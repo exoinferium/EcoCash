@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { BadgeInfo, LogOut, MapPin, Menu } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { defaultState, nearbyPlaces, STORAGE_KEY } from './data';
 import type { AppState, Page } from './types';
 
@@ -552,6 +553,7 @@ export function App() {
           {state.loggedIn ? 'Logout' : 'Log in'}
         </button>
       </section>
+      <Analytics />
     </>
   );
 }
